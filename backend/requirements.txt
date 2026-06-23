@@ -1,0 +1,9 @@
+fastapi==0.136.1
+uvicorn==0.47.0
+requests==2.34.2
+python-dotenv==1.2.2
+chromadb==1.5.9
+sentence-transformers==5.5.0
+faster-whisper==1.2.1
+python-multipart==0.0.20
+tenacity==9.0.0
